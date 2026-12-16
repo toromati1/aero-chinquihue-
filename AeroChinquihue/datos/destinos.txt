@@ -1,0 +1,13 @@
+Cochamo|20000|5000
+Puelo Bajo|20000|5000
+Contao|20000|5000
+Rio Negro|25000|6000
+Pupelde|25000|6000
+Chepu|30000|8000
+Ayacara|30000|8000
+Pillan|40000|12000
+Renihue|40000|12000
+Isla Quenac|40000|12000
+Palqui|40000|12000
+Chaiten|50000|15000
+Santa Barbara|50000|15000
